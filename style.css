@@ -31,3 +31,17 @@ section p {
     font-size: 18px;
     margin-bottom: 20px;
 }
+a {
+    display: inline-block;
+    background-color: #c92a37;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin: 10px 5px;
+    font-size: 16px;
+}
+
+a:hover {
+    background-color: #a61e29;
+}
