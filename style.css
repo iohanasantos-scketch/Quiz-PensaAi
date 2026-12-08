@@ -94,3 +94,9 @@ section h3 {
     font-size: 22px;
     margin-bottom: 20px;
 }
+section:hover {
+    border: 1px solid #c92a37;
+}
+form label:hover {
+    color: #4cc9f0;
+}
