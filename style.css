@@ -100,3 +100,20 @@ section:hover {
 form label:hover {
     color: #4cc9f0;
 }
+@media (max-width: 600px) {
+    main {
+        padding: 15px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    section h2 {
+        font-size: 23px;
+    }
+}
