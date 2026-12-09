@@ -30,4 +30,4 @@ for pergunta in perguntas[jogador["categoria"]]:
 
 print("\n===== RESULTADO =====")
 print("Jogador:", jogador["nome"])
-print("Acertos:", jogador["pontuacao"])
+print("Pontuação:", jogador["pontuacao"] * 100 / len(perguntas[jogador["categoria"]]), "%")
