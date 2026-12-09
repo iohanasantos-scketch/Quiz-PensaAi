@@ -82,8 +82,8 @@ opcoes ={
         ("A. Um conjunto de instruções para resolver um problema","B. Uma peça do computador","C. Um sistema operacional","D. Um programa de edição"),
         ("A. =", "B. ==", "C. !=", "D. +"),
         ("A. Um espaço para armazenar dados","B. Um tipo de teclado","C. Uma página da internet","D. Um programa de desenho"),
-        ("A. -", "B. *", "C. +", "D. /") 
-        ("A. Professor", "B. Designer", "C. Programador", "D. Fotógrafo")
+        ("A. -", "B. *", "C. +", "D. /"),
+        ("A. Professor", "B. Designer", "C. Programador", "D. Fotógrafo"),
         ("A. input()", "B. print()", "C. int()", "D. if"),
         ("A. Criar instruções para o computador", "B. Desenhar no papel", "C. Digitar textos apenas", "D. Navegar na internet"),
         ("A. .html", "B. .py", "C. .css", "D. .txt"),
@@ -143,4 +143,74 @@ opcoes ={
         ("A. Lei de Newton", "B. Lei de Ohm", "C. Equação dos gases ideais", "D. Lei de Lavoisier")
   )
 
-},
+}
+
+respostas = {
+    
+    "Programação": (
+    "C", "A", "B", "A", "C", "C", "B", "A", "B", "B"
+),
+    "Cultura Pop": (
+        "A", "B", "A", "B", "B", "B", "C", "A", "C", "A"
+    ),
+
+    "História": (
+        "B", "C", "C", "B", "A", "C", "A", "C", "D", "B"
+    ),
+
+    "Literatura": (
+        "A", "C", "B", "C", "A", "B", "B", "A", "A", "C"
+    ),
+
+    "Química Geral": (
+        "B", "C", "B", "B", "A", "C", "B", "A", "A", "C"
+    )
+}
+
+
+print("===== PENSA AÍ =====")
+print("Escolha uma categoria:")
+
+for categoria in perguntas:
+    print(categoria)
+
+categoria_escolhida= input("Digite a categoria desejada: ")
+palpites = []
+pontuacao = 0
+numero_pergunta = 0
+
+for pergunta in perguntas[categoria_escolhida]:
+    print("----------------------------")
+    print(pergunta)
+
+    for opcao in opcoes[categoria_escolhida][numero_pergunta]:
+        print(opcao)
+
+    palpite = input("Digite a sua resposta: ").upper()
+    palpites.append(palpite)
+
+    if palpite == respostas[categoria_escolhida][numero_pergunta]:
+        pontuacao += 1
+        print("CORRETO!")
+    else:
+        print("INCORRETO!")
+        print(f"{respostas[categoria_escolhida][numero_pergunta]} é a resposta correta.")
+
+    numero_pergunta += 1
+
+print("-------------------------------------")
+print("           Resultado Final           ")
+print("-------------------------------------")
+
+print("Respostas corretas: ", end="")
+for resposta in respostas[categoria_escolhida]:
+    print(resposta, end=" ")
+print()
+
+print("Palpites: ", end="")
+for palpite in palpites:
+    print(palpite, end=" ")
+print()
+
+pontuacao = int(pontuacao / len(perguntas[categoria_escolhida]) * 100)
+print(f"Sua pontuação é: {pontuacao}%")
