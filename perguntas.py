@@ -1,7 +1,7 @@
 #Autor: Iohana Cristina
 
 categorias = (
-    "Python",
+    "Programação",
     "Cultura Pop",
     "História",
     "Literatura",
@@ -166,51 +166,3 @@ respostas = {
         "B", "C", "B", "B", "A", "C", "B", "A", "A", "C"
     )
 }
-
-
-print("===== PENSA AÍ =====")
-print("Escolha uma categoria:")
-
-for categoria in perguntas:
-    print(categoria)
-
-categoria_escolhida= input("Digite a categoria desejada: ")
-palpites = []
-pontuacao = 0
-numero_pergunta = 0
-
-for pergunta in perguntas[categoria_escolhida]:
-    print("----------------------------")
-    print(pergunta)
-
-    for opcao in opcoes[categoria_escolhida][numero_pergunta]:
-        print(opcao)
-
-    palpite = input("Digite a sua resposta: ").upper()
-    palpites.append(palpite)
-
-    if palpite == respostas[categoria_escolhida][numero_pergunta]:
-        pontuacao += 1
-        print("CORRETO!")
-    else:
-        print("INCORRETO!")
-        print(f"{respostas[categoria_escolhida][numero_pergunta]} é a resposta correta.")
-
-    numero_pergunta += 1
-
-print("-------------------------------------")
-print("           Resultado Final           ")
-print("-------------------------------------")
-
-print("Respostas corretas: ", end="")
-for resposta in respostas[categoria_escolhida]:
-    print(resposta, end=" ")
-print()
-
-print("Palpites: ", end="")
-for palpite in palpites:
-    print(palpite, end=" ")
-print()
-
-pontuacao = int(pontuacao / len(perguntas[categoria_escolhida]) * 100)
-print(f"Sua pontuação é: {pontuacao}%")
