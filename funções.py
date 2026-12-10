@@ -12,27 +12,30 @@ def escolher_categoria():
         print(categoria)
         
     jogador["categoria"] = input("Digite a categoria: ")
-    
+
 def fazer_perguntas():
-    numero = 0
-    
+    numero_pergunta = 0
+
     for pergunta in perguntas[jogador["categoria"]]:
         print("\n" + pergunta)
-        
-        for opcao in opcoes[jogador["categoria"]][numero]:
+
+        for opcao in opcoes[jogador["categoria"]][numero_pergunta]:
             print(opcao)
-            
-    resposta = input("Digite a sua resposta: ").upper()
+
+        palpite = input("Digite sua resposta: ").upper().strip()
+
+        if palpite == respostas[jogador["categoria"]][numero_pergunta]:
+            jogador["pontuacao"] += 1
+            print("CORRETO!")
+        else:
+            print("INCORRETO!")
+            print(f"{respostas[jogador['categoria']][numero_pergunta]} é a resposta correta.")
+
+        numero_pergunta += 1
+
+        
     
-    if resposta == respostas[jogador["categoria"]][numero]:
-        print("Resposta correta!")
-        jogador["pontuacao"] += 1
-    else:
-        print("Resposta incorreta!")
-        print("A resposta correta é:", respostas[jogador["categoria"]][numero])
-    numero += 1
-    
-    def mostrar_resultado():
+def mostrar_resultado():
         print("\n ======RESULTADO======")
         print("Jogador:", jogador["nome"])
         
@@ -40,7 +43,8 @@ def fazer_perguntas():
         
         print("Pontuação:", porcentagem, "%")
         
-    def iniciar_quiz():
+
+def iniciar_quiz():
         pedir_nome()
         escolher_categoria()
         fazer_perguntas()
