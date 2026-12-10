@@ -11,68 +11,68 @@ categorias = (
 perguntas = {
 
     "Programação": (
-        "Python possui uma estrutura similar a vetores denominada:",
-        "O que é um algoritmo?",
-        "Qual operador é utilizado para verificar igualdade em Python?",
-        "O que é uma variável?",
-        "Qual símbolo representa uma soma em Python?",
-        "Qual profissional desenvolve programas e sistemas?",
-        "Qual comando mostra uma mensagem na tela em Python?",
-        "Para que serve um computador?",
-        "Qual extensão é utilizada para salvar arquivos Python?",
-        "Qual comando é utilizado para receber informações digitadas pelo usuário?"
+        "1. Python possui uma estrutura similar a vetores denominada:",
+        "2. O que é um algoritmo?",
+        "3. Qual operador é utilizado para verificar igualdade em Python?",
+        "4. O que é uma variável?",
+        "5. Qual símbolo representa uma soma em Python?",
+        "6. Qual profissional desenvolve programas e sistemas?",
+        "7. Qual comando mostra uma mensagem na tela em Python?",
+        "8. Para que serve um computador?",
+        "9. Qual extensão é utilizada para salvar arquivos Python?",
+        "10. Qual comando é utilizado para receber informações digitadas pelo usuário?"
  ),
     
     "Cultura Pop": (
-        "Qual foi o álbum de estreia de Billie Eilish?",
-        "Qual cantora lançou o álbum 'Renaissance' em 2022?",
-        "Qual música de Miley Cyrus venceu o Grammy de Gravação do Ano em 2024?",
-        "Qual cantora interpreta a música 'Happier Than Ever'?",
-        "Qual é o nome do álbum de estreia de Olivia Rodrigo?",
-        "Qual cantora lançou o álbum 'Lemonade', conhecido por abordar temas de relacionamento e identidade?",
-        "Qual artista brasileira lançou o álbum 'Escândalo Íntimo'?",
-        "Qual cantora ficou conhecida mundialmente com o álbum 'Born to Die'?",
-        "Qual música de Taylor Swift faz parte do álbum 'Midnights' e conta com participação de Lana Del Rey?",
-        "Qual cantora lançou o álbum 'The Rise and Fall of a Midwest Princess'?"
+        "1. Qual foi o álbum de estreia de Billie Eilish?",
+        "2. Qual cantora lançou o álbum 'Renaissance' em 2022?",
+        "3. Qual música de Miley Cyrus venceu o Grammy de Gravação do Ano em 2024?",
+        "4. Qual cantora interpreta a música 'Happier Than Ever'?",
+        "5. Qual é o nome do álbum de estreia de Olivia Rodrigo?",
+        "6. Qual cantora lançou o álbum 'Lemonade', conhecido por abordar temas de relacionamento e identidade?",
+        "7. Qual artista brasileira lançou o álbum 'Escândalo Íntimo'?",
+        "8. Qual cantora ficou conhecida mundialmente com o álbum 'Born to Die'?",
+        "9. Qual música de Taylor Swift faz parte do álbum 'Midnights' e conta com participação de Lana Del Rey?",
+        "10. Qual cantora lançou o álbum 'The Rise and Fall of a Midwest Princess'?"
     ),
     
     "História": (
-        "Em que ano ocorreu a queda do Muro de Berlim?",
-        "Quem foi o primeiro presidente do Brasil?",
-        "Qual civilização antiga construiu as pirâmides de Gizé?",
-        "Qual acontecimento marcou o início da Primeira Guerra Mundial?",
-        "Quem assinou a Lei Áurea, que aboliu a escravidão no Brasil?",
-        "Em que ano ocorreu a Proclamação da República no Brasil?",
-        "Qual era o principal objetivo das Grandes Navegações?",
-        "Quem foi o líder da Alemanha durante grande parte da Segunda Guerra Mundial?",
-        "Qual povo antigo desenvolveu a democracia em Atenas?",
-        "Qual movimento histórico brasileiro teve como objetivo conquistar a independência do país?"
+        "1. Em que ano ocorreu a queda do Muro de Berlim?",
+        "2. Quem foi o primeiro presidente do Brasil?",
+        "3. Qual civilização antiga construiu as pirâmides de Gizé?",
+        "4. Qual acontecimento marcou o início da Primeira Guerra Mundial?",
+        "5. Quem assinou a Lei Áurea, que aboliu a escravidão no Brasil?",
+        "6. Em que ano ocorreu a Proclamação da República no Brasil?",
+        "7. Qual era o principal objetivo das Grandes Navegações?",
+        "8. Quem foi o líder da Alemanha durante grande parte da Segunda Guerra Mundial?",
+        "9. Qual povo antigo desenvolveu a democracia em Atenas?",
+        "10. Qual movimento histórico brasileiro teve como objetivo conquistar a independência do país?"
 ),
 
     "Literatura": (
-        "Quem escreveu 'Dom Casmurro'?",
-        "Qual é o gênero literário de 'O Pequeno Príncipe'?",
-        "Quem é o autor de 'Cem Anos de Solidão'?",
-        "Qual obra é considerada a primeira novela moderna da literatura brasileira?",
-        "Quem escreveu 'A Metamorfose'?",
-        "Qual é o autor de 'O Senhor dos Anéis'?",
-        "Quem escreveu 'Grande Sertão: Veredas'?",
-        "Qual é o gênero literário de '1984'?",
-        "Quem é o autor de 'O Alquimista'?",
-        "Qual obra é considerada um marco do romantismo brasileiro?"
+        "1. Quem escreveu 'Dom Casmurro'?",
+        "2. Qual é o gênero literário de 'O Pequeno Príncipe'?",
+        "3. Quem é o autor de 'Cem Anos de Solidão'?",
+        "4. Qual obra é considerada a primeira novela moderna da literatura brasileira?",
+        "5. Quem escreveu 'A Metamorfose'?",
+        "6. Qual é o autor de 'O Senhor dos Anéis'?",
+        "7. Quem escreveu 'Grande Sertão: Veredas'?",
+        "8. Qual é o gênero literário de '1984'?",
+        "9. Quem é o autor de 'O Alquimista'?",
+        "10. Qual obra é considerada um marco do romantismo brasileiro?"
     ),
     
     "Química Geral": (
-        "Qual é a unidade básica da matéria?",
-        "Qual elemento químico tem o símbolo O?",
-        "O que é uma reação química?",
-        "Qual é a fórmula química da água?",
-        "O que é um ácido segundo a teoria de Arrhenius?",
-        "Qual é a unidade de medida da quantidade de substância no Sistema Internacional (SI)?",
-        "O que é uma solução saturada?",
-        "Qual é a diferença entre uma mistura homogênea e uma heterogênea?",
-        "O que significa pH em química?",
-        "Qual é a lei que relaciona pressão, volume e temperatura de um gás ideal?"
+        "1. Qual é a unidade básica da matéria?",
+        "2. Qual elemento químico tem o símbolo O?",
+        "3. O que é uma reação química?",
+        "4. Qual é a fórmula química da água?",
+        "5. O que é um ácido segundo a teoria de Arrhenius?",
+        "6. Qual é a unidade de medida da quantidade de substância no Sistema Internacional (SI)?",
+        "7. O que é uma solução saturada?",
+        "8. Qual é a diferença entre uma mistura homogênea e uma heterogênea?",
+        "9. O que significa pH em química?",
+        "10. Qual é a lei que relaciona pressão, volume e temperatura de um gás ideal?"
     )
 }
 
