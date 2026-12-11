@@ -2,6 +2,7 @@
 
 from perguntas import perguntas, opcoes, respostas, categorias
 from jogador import jogador
+from ranking import salvar_pontuacao
 
 def pedir_nome():
     jogador["nome"] = input("Digite seu nome: ")
@@ -50,3 +51,4 @@ def iniciar_quiz():
         fazer_perguntas()
         mostrar_resultado()
         
+        salvar_pontuacao(jogador["nome"], jogador["pontuacao"])

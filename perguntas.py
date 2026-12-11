@@ -166,3 +166,17 @@ respostas = {
         "B", "C", "B", "B", "A", "C", "B", "A", "A", "C"
     )
 }
+
+import csv
+
+with open("perguntas.csv", "w", newline="", encoding="utf-8") as arquivo:
+    escritor = csv.writer(arquivo)
+
+    for categoria in categorias:
+        for i in range(len(perguntas[categoria])):
+            escritor.writerow([
+                categoria,
+                perguntas[categoria][i],
+                opcoes[categoria][i],
+                respostas[categoria][i]
+            ])
